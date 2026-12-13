@@ -1,63 +1,19 @@
-# Andrea Giovannoni | Cybersecurity Portfolio Hub
+# CerberusSec | Portfolio di Andrea Giovannoni
 
-Questo repository e il punto di ingresso del mio GitHub pubblico.
+Lavoro nelle telecomunicazioni da oltre vent’anni. A chi entra in negozio con un messaggio sospetto interessa soprattutto capire se può fidarsi e cosa rischia se risponde. È una delle ragioni per cui mi interessa il social engineering.
 
-Qui tengo insieme tre cose:
-- i progetti e i case study che oggi mi rappresentano meglio
-- le repository piu orientate a strumenti, script e workflow pratici
-- il materiale del percorso Epicode, che lascio pubblico per mostrare l'evoluzione del lavoro
+Qui raccolgo le mie indagini OSINT, i progetti personali e alcuni esercizi di cybersecurity.
 
-Per orientarti meglio:
-- [LEARNING-JOURNEY.md](./LEARNING-JOURNEY.md) per le repository di studio
-- [TOOLING.md](./TOOLING.md) per la parte piu operativa e tecnica
+## Indagini e analisi
 
-## In Evidenza
+- [Un profilo Instagram quasi identico a quello originale](https://github.com/AndrewG83-sdt/digital-impersonation-osint-investigation/blob/main/report/report_redacted.it.md). Ho confrontato i profili e cercato riscontri su altre piattaforme. Ho tolto dal report i riferimenti che avrebbero permesso di risalire al caso.
+- [Il rischio di dipendere dallo stesso fornitore SaaS in sanità](https://github.com/AndrewG83-sdt/healthcare-saas-supply-chain-intelligence-analysis-2026/blob/main/01_Executive_Brief.md). Ho provato a ragionare sulle conseguenze di un disservizio che coinvolge più strutture contemporaneamente.
+- [Laboratorio OSINT](https://github.com/AndrewG83-sdt/osint-case-investigation-lab). Due simulazioni, un dominio sospetto e un’azienda fittizia. Ho lasciato anche gli appunti di lavoro.
 
-- [healthcare-saas-supply-chain-intelligence-analysis-2026](https://github.com/AndrewG83-sdt/healthcare-saas-supply-chain-intelligence-analysis-2026)
-  Intelligence assessment su rischio sistemico nella supply chain healthcare SaaS.
+## Strumenti e laboratorio
 
-- [Analisi-Indicatori-di-Compromissione-IOC-Cattura-Wireshark](https://github.com/AndrewG83-sdt/Analisi-Indicatori-di-Compromissione-IOC-Cattura-Wireshark)
-  Analisi di IOC e traffico di rete con taglio difensivo.
+Con [OSINT Control Center](https://github.com/AndrewG83-sdt/osint-control-center) raccolgo note e fonti e tengo traccia dei collegamenti fra gli elementi di un’indagine. [SDT Smishing Shield](https://github.com/AndrewG83-sdt/sdt-smishing-shield) parte invece dallo screenshot di un messaggio e spiega quali segnali lo rendono sospetto.
 
-- [Report-di-Analisi-Log-Splunk-su-file-tutorialdata](https://github.com/AndrewG83-sdt/Report-di-Analisi-Log-Splunk-su-file-tutorialdata)
-  Esempio di analisi log e lettura investigativa tramite Splunk.
+Nel mio laboratorio uso Linux, Docker e Proxmox. Fra le esercitazioni ho selezionato l’[analisi dei log con Splunk](https://github.com/AndrewG83-sdt/Report-di-Analisi-Log-Splunk-su-file-tutorialdata), la [lettura di una cattura Wireshark](https://github.com/AndrewG83-sdt/Analisi-Indicatori-di-Compromissione-IOC-Cattura-Wireshark) e la [gestione di un database compromesso](https://github.com/AndrewG83-sdt/INCIDENT-RESPONSE-REPORT08072025).
 
-- [Cyber-nmap-playbook](https://github.com/AndrewG83-sdt/Cyber-nmap-playbook)
-  Playbook operativo per scansioni Nmap ripetibili, report e confronto tra run.
-
-- [linux-hardening-starter](https://github.com/AndrewG83-sdt/linux-hardening-starter)
-  Starter prudente per hardening Linux con backup e rollback.
-
-- [cerberussec-site](https://github.com/AndrewG83-sdt/cerberussec-site)
-  Hub del portfolio e punto di partenza del profilo.
-
-## Altri Repo Utili
-
-- [23andMe-Breach-2023-study-case](https://github.com/AndrewG83-sdt/23andMe-Breach-2023-study-case)
-- [Script-Python-per-Avvio-di-OpenVAS-GVM-su-Kali-Linux](https://github.com/AndrewG83-sdt/Script-Python-per-Avvio-di-OpenVAS-GVM-su-Kali-Linux)
-- [port-scanner-didattico](https://github.com/AndrewG83-sdt/port-scanner-didattico)
-- [opencti-starter-notes](https://github.com/AndrewG83-sdt/opencti-starter-notes)
-
-## Focus
-
-- incident response e analisi post-incidente
-- malware analysis e studio delle TTP
-- IOC, log analysis, Wireshark e Splunk
-- vulnerability management, hardening e strumenti come Nmap e OpenVAS
-- reportistica tecnica e traduzione del rischio in linguaggio chiaro
-- tooling difensivo, playbook e workflow ripetibili
-
-## Learning Journey
-
-Molti repository con prefissi come `ex`, `pratica`, `laboratorio`, oppure con date nel nome, nascono dal mio percorso di studio con Epicode e da esercitazioni pratiche svolte nel 2025.
-
-Li tengo pubblici perche fanno parte del percorso e mostrano come il lavoro si e evoluto nel tempo.
-
-## Nota
-
-Tutti i repository vanno letti in chiave difensiva, didattica o di ricerca autorizzata.
-
-## Contatti
-
-- LinkedIn: [Andrea Giovannoni](https://www.linkedin.com/in/andrea-giovannoni-253b1b54/)
-- GitHub: [AndrewG83-sdt](https://github.com/AndrewG83-sdt)
+[Altri strumenti](./TOOLING.md) · [Percorso EPICODE](./LEARNING-JOURNEY.md) · [Profilo GitHub](https://github.com/AndrewG83-sdt)

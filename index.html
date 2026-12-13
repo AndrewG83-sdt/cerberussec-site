@@ -2,16 +2,16 @@
 <html lang="it">
 <head>
   <meta charset="utf-8">
-  <title>CerberusSec — Cyber Security 24/7</title>
+  <title>CerberusSec — Portfolio di cybersecurity</title>
   <meta name="viewport" content="width=device-width, initial-scale=1">
 
   <!-- Meta SEO -->
-  <meta name="description" content="CerberusSec: sicurezza informatica offensiva e difensiva per PMI e imprese. Penetration Test, Red/Purple Team, SOC & Monitoring, Incident Response, Compliance.">
+  <meta name="description" content="Indagini OSINT, analisi delle minacce e progetti di laboratorio di Andrea Giovannoni.">
   <meta name="theme-color" content="#0b0f14">
 
   <!-- Open Graph -->
-  <meta property="og:title" content="CerberusSec — Cyber Security 24/7">
-  <meta property="og:description" content="Proteggiamo il tuo business con metodologie enterprise: Pentest, Red/Purple Team, SOC, IR, Compliance.">
+  <meta property="og:title" content="CerberusSec — Portfolio di cybersecurity">
+  <meta property="og:description" content="Indagini OSINT, analisi delle minacce e progetti di laboratorio di Andrea Giovannoni.">
   <meta property="og:image" content="logo.png">
   <meta property="og:type" content="website">
 
@@ -85,148 +85,37 @@
   </style>
 </head>
 <body>
-
-  <!-- NAV -->
-  <nav class="nav">
-    <div class="wrap nav-inner">
-      <div class="brand">
-        <img src="./logo.png" alt="Logo CerberusSec" class="logo">
-        <span>CERBERUS<b>SEC</b></span>
+  <nav class="nav"><div class="wrap nav-inner">
+    <div class="brand"><img src="./logo.png" alt="" class="logo"><span>CERBERUS<b>SEC</b></span></div>
+    <a href="https://github.com/AndrewG83-sdt">GitHub</a>
+  </div></nav>
+  <main class="wrap">
+    <header class="section hero">
+      <div>
+        <p>Andrea Giovannoni · Portfolio personale</p>
+        <h1>Indagini OSINT e <span style="color:var(--brand)">analisi delle minacce</span></h1>
+        <p class="sub">Lavoro nelle telecomunicazioni da oltre vent’anni. Qui raccolgo le mie analisi e quello che sperimento nel mio laboratorio di cybersecurity.</p>
+        <a class="btn" href="#progetti">Esplora i progetti</a>
       </div>
-      <div class="menu">
-        <a href="#servizi">Servizi</a>
-        <a href="#chi-siamo">Chi siamo</a>
-        <a href="#contatti">Contatti</a>
+      <article class="card">
+        <p class="note">Caso reale anonimizzato</p>
+        <h2>Due profili Instagram, una differenza minima nel nome</h2>
+        <p>La ricerca dello username ha restituito molti risultati. Pochi però permettevano di collegare tra loro gli account. Nel report spiego quali riscontri ho tenuto e quali ho scartato.</p>
+        <a class="btn ghost" href="https://github.com/AndrewG83-sdt/digital-impersonation-osint-investigation/blob/main/report/report_redacted.it.md">Leggi il caso</a>
+      </article>
+    </header>
+    <section class="section" id="progetti">
+      <h2 class="h2">Progetti e laboratori</h2>
+      <div class="grid-3">
+        <article class="card"><h3><a href="https://github.com/AndrewG83-sdt/healthcare-saas-supply-chain-intelligence-analysis-2026">Sanità e servizi cloud ↗</a></h3><p>Le conseguenze di un’interruzione presso un fornitore comune a più strutture sanitarie.</p></article>
+        <article class="card"><h3><a href="https://github.com/AndrewG83-sdt/osint-case-investigation-lab">Laboratorio OSINT ↗</a></h3><p>Due casi simulati con il diario delle verifiche e le conclusioni.</p></article>
+        <article class="card"><h3><a href="https://github.com/AndrewG83-sdt/osint-control-center">OSINT Control Center ↗</a></h3><p>Un’app locale per gestire appunti, fonti e relazioni tra entità.</p></article>
+        <article class="card"><h3><a href="https://github.com/AndrewG83-sdt/sdt-smishing-shield">SDT Smishing Shield ↗</a></h3><p>Dallo screenshot di un messaggio ai segnali di una possibile truffa.</p></article>
+        <article class="card"><h3><a href="https://github.com/AndrewG83-sdt/Report-di-Analisi-Log-Splunk-su-file-tutorialdata">Analisi con Splunk ↗</a></h3><p>Tentativi di accesso SSH e anomalie nei log di un server web.</p></article>
+        <article class="card"><h3><a href="https://github.com/AndrewG83-sdt/INCIDENT-RESPONSE-REPORT08072025">Incident response ↗</a></h3><p>Esercitazione sull’isolamento e il ripristino di un database compromesso.</p></article>
       </div>
-    </div>
-  </nav>
-
-  <!-- HERO -->
-  <header class="wrap section hero" id="home">
-    <div>
-      <h1>Difendiamo il tuo business. <span style="color:var(--brand)">Cyber Security 24/7</span>.</h1>
-      <p class="sub">Siamo <strong>CerberusSec</strong>, azienda specializzata in sicurezza informatica offensiva e difensiva. Offriamo
-        <em>penetration test</em>, <em>red/purple team</em>, <em>monitoraggio</em> e <em>incident response</em> per proteggere applicazioni e infrastrutture con metodologie enterprise.</p>
-      <div class="cta">
-        <a class="btn" href="#contatti">Richiedi una consulenza</a>
-        <a class="btn ghost" href="#servizi">Vedi i servizi</a>
-      </div>
-    </div>
-
-    <!-- KPI aggiornati -->
-    <div class="card" aria-label="Perché scegliere CerberusSec">
-      <div class="kpis">
-        <div class="card">
-          <span class="val">2.200/giorno</span>
-          <span>Attacchi in Europa</span>
-          <span class="note" style="margin-top:6px;display:block">+30 % in 5 anni</span>
-        </div>
-        <div class="card">
-          <span class="val">Standard &amp; Framework</span>
-          <span>NIS2 · ISO/IEC 27001</span>
-          <span class="note" style="margin-top:6px;display:block">NIST CSF · CIS Controls</span>
-        </div>
-        <div class="card">
-          <span class="val">24/7</span>
-          <span>Threat monitoring</span>
-        </div>
-      </div>
-    </div>
-  </header>
-
-  <!-- SERVIZI -->
-  <section class="wrap section" id="servizi">
-    <h2 class="h2">Servizi</h2>
-    <p class="sub">Approccio end-to-end: prevenzione, rilevazione, risposta e miglioramento continuo.</p>
-    <div class="grid-3">
-      <div class="card"><h3>Penetration Test</h3><p>Web, mobile, rete e cloud. Evidenze tecniche, priorità di rischio e remediation guidata.</p></div>
-      <div class="card"><h3>Red &amp; Purple Team</h3><p>Simulazioni realistiche per testare detection/response e migliorare il SOC.</p></div>
-      <div class="card"><h3>SOC &amp; Monitoring</h3><p>Telemetria centralizzata, correlazione eventi e use case su misura.</p></div>
-      <div class="card"><h3>Hardening &amp; Zero-Trust</h3><p>Identity, segmentazione, least-privilege, sicurezza applicativa e DevSecOps.</p></div>
-      <div class="card"><h3>Incident Response</h3><p>Contenimento, forensics, ripristino operativo con report post-incident.</p></div>
-      <div class="card"><h3>Compliance</h3><p>NIS2, ISO/IEC 27001, CIS Controls e best practice di settore.</p></div>
-    </div>
-  </section>
-
-  <!-- CHI SIAMO -->
-  <section class="wrap section" id="chi-siamo">
-    <h2 class="h2">Chi siamo</h2>
-    <p class="sub">Operiamo come estensione del tuo team IT/SecOps, con trasparenza e metriche concrete.</p>
-    <div class="card">
-      <ul style="margin:0; padding-left:18px; line-height:1.8">
-        <li>Metodologie standardizzate integrate con pipeline e strumenti esistenti.</li>
-        <li>Threat-modeling e roadmap pragmatiche per massimizzare il ROI.</li>
-        <li>Impegno su riservatezza, integrità e disponibilità dei dati (principi CIA).</li>
-      </ul>
-    </div>
-  </section>
-
-  <!-- CONTATTI -->
-  <section class="wrap section contact" id="contatti">
-    <h2 class="h2">Contattaci</h2>
-    <p class="sub">Parla con un nostro esperto: risposta entro 1 giorno lavorativo.</p>
-    <div class="card">
-      <form onsubmit="return cerbMailto(this)">
-        <input class="input" type="text" name="name" placeholder="Nome e cognome" required>
-        <input class="input" type="email" name="email" placeholder="Email" required>
-        <textarea class="input" name="message" rows="5" placeholder="Raccontaci le tue esigenze" required></textarea>
-
-        <!-- Checkbox privacy (obbligatoria) -->
-        <label class="form-check">
-          <input type="checkbox" id="privacy" required>
-          <span>Dichiaro di aver letto l’<a href="privacy.html">informativa privacy</a> e acconsento al trattamento dei dati per essere ricontattato.</span>
-        </label>
-
-        <button class="btn" type="submit">Invia richiesta</button>
-        <div id="cerbMsg" class="note" style="margin-top:6px"></div>
-      </form>
-      <p class="note" style="margin-top:10px">Oppure scrivi a: <a href="mailto:info@cerberussec.it">info@cerberussec.it</a></p>
-    </div>
-  </section>
-
-  <!-- FOOTER -->
-  <footer class="wrap footer">
-    <div style="display:flex;gap:10px;align-items:center;justify-content:center;margin-bottom:8px">
-      <img src="./logo.png" alt="" width="22" height="22" style="opacity:.8">
-      <strong>CerberusSec</strong>
-    </div>
-    © <span id="y"></span> CerberusSec · Tutti i diritti riservati · <a href="privacy.html">Privacy Policy</a>
-  </footer>
-
-  <script>
-    'use strict';
-    // Smooth scroll
-    document.querySelectorAll('a[href^="#"]').forEach(a=>{
-      a.addEventListener('click', e=>{
-        const id=a.getAttribute('href').slice(1);
-        const el=document.getElementById(id);
-        if(el){e.preventDefault();el.scrollIntoView({behavior:'smooth'});}
-      });
-    });
-
-    // Mailto
-    function cerbMailto(f){
-      const name=(f.name.value||'').trim();
-      const email=(f.email.value||'').trim();
-      const msg=(f.message.value||'').trim();
-      const consent=document.getElementById('privacy');
-      if(!name||!email||!msg||!consent||!consent.checked) return false;
-
-      const to="info@cerberussec.it"; // cambia qui la tua email
-      const subject=encodeURIComponent("Richiesta contatto — CerberusSec");
-      const body=encodeURIComponent("Nome: "+name+"\nEmail: "+email+"\n\nMessaggio:\n"+msg+"\n");
-
-      const infoEl=document.getElementById("cerbMsg");
-      if(infoEl) infoEl.textContent="Apro il client email…";
-      window.location.href=`mailto:${to}?subject=${subject}&body=${body}`;
-      return false;
-    }
-
-    // Anno
-    (function(){
-      const el=document.getElementById('y');
-      if(el) el.textContent=new Date().getFullYear();
-    })();
-  </script>
+    </section>
+  </main>
+  <footer class="wrap footer"><a href="https://github.com/AndrewG83-sdt/cerberussec-site/blob/main/LEARNING-JOURNEY.md">Percorso EPICODE</a> · <a href="./privacy.html">Privacy</a></footer>
 </body>
 </html>

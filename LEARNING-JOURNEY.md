@@ -1,51 +1,28 @@
-# Learning Journey: Epicode e Laboratori
+# Il mio percorso in EPICODE
 
-Questa pagina serve a contestualizzare le repository nate durante il mio percorso di studi con Epicode.
+Ho lasciato online anche i primi esercizi. Alcuni hanno ancora la data di consegna come nome. Qui li ho raggruppati per argomento, così si può seguire il percorso senza dover aprire ogni singolo repository.
 
-## Perche le mantengo pubbliche
+## Primi esercizi e reti
 
-Non le considero "rumore". Le mantengo online perche raccontano la traiettoria completa:
-- primi esercizi
-- laboratori guidati
-- repository datate per pratica quotidiana
-- passaggio progressivo da esercitazioni generiche a casi cybersecurity piu strutturati
+- [Primo documento](https://github.com/AndrewG83-sdt/epicodepdf)
+- [Esercitazione pratica 1](https://github.com/AndrewG83-sdt/pratica1esercizio)
+- [Esercitazione pratica 2](https://github.com/AndrewG83-sdt/eserciziopratico2)
+- [Laboratorio del 7 marzo](https://github.com/AndrewG83-sdt/laboratorio07032025)
+- [Reti, 11 marzo](https://github.com/AndrewG83-sdt/epicode-network-lab-2025-03-11)
+- [Laboratorio del 25 marzo](https://github.com/AndrewG83-sdt/epicode-cybersecurity-lab-2025-03-25)
 
-## Come interpretare i nomi
+## Python e sicurezza web
 
-- `epicodepdf`, `pratica1esercizio`, `eserciziopratico2`, `laboratorio...`: materiali ed esercitazioni del percorso formativo
-- `ex...`: repository di esercizi puntuali o laboratori datati
-- `report...` / `REPORT...`: elaborati tecnici o consegne strutturate
-- repository con date nel nome: snapshot del lavoro svolto in specifiche giornate o moduli
+- [Un gioco in Python](https://github.com/AndrewG83-sdt/epicode-python-game-lab-2025-04-01)
+- [Esercizi sui socket](https://github.com/AndrewG83-sdt/epicode-python-socket-lab-2025-04-08)
+- [Sicurezza web in ambiente DVWA](https://github.com/AndrewG83-sdt/epicode-dvwa-web-security-lab-2025-04-15)
 
-## Repository rappresentative del percorso
+## Dai laboratori ai report
 
-- [epicodepdf](https://github.com/AndrewG83-sdt/epicodepdf)
-- [pratica1esercizio](https://github.com/AndrewG83-sdt/pratica1esercizio)
-- [eserciziopratico2](https://github.com/AndrewG83-sdt/eserciziopratico2)
-- [laboratorio07032025](https://github.com/AndrewG83-sdt/laboratorio07032025)
-- [ex11032025](https://github.com/AndrewG83-sdt/ex11032025)
-- [ex25032025](https://github.com/AndrewG83-sdt/ex25032025)
-- [ex010425_game1](https://github.com/AndrewG83-sdt/ex010425_game1)
-- [ex150425-dvwa](https://github.com/AndrewG83-sdt/ex150425-dvwa)
-- [benchmark160525](https://github.com/AndrewG83-sdt/benchmark160525)
-- [benchmark130625](https://github.com/AndrewG83-sdt/benchmark130625)
+- [Benchmark di giugno](https://github.com/AndrewG83-sdt/benchmark130625)
+- [Valutazione dei rischi e perdite annuali attese](https://github.com/AndrewG83-sdt/REPORT-DI-VALUTAZIONE-DEI-RISCHI-E-PERDITE-ANNUALI-ATTESE)
+- [Risposta a un incidente](https://github.com/AndrewG83-sdt/INCIDENT-RESPONSE-REPORT08072025)
+- [Hardening di Windows Server 2022](https://github.com/AndrewG83-sdt/Report-tecnico-Hardening-dei-Sistemi-e-Checklist-per-Windows-Server-2022)
+- [Analisi dei log con Splunk](https://github.com/AndrewG83-sdt/Report-di-Analisi-Log-Splunk-su-file-tutorialdata)
 
-## Cosa guardare prima
-
-Se vuoi valutare il mio livello attuale, parti dai repository in evidenza nel [README principale](./README.md).
-
-Se vuoi capire l'evoluzione del percorso, queste repository di studio mostrano:
-- continuita
-- apprendimento progressivo
-- esposizione a strumenti e contesti diversi
-- passaggio da esercizi guidati a progetti e report piu autonomi
-
-## Stato delle repository di studio
-
-- contenuti originali preservati
-- nessuna cancellazione del materiale storico
-- repository mantenute come documentazione del percorso, non come portfolio principale
-
-## Nota etica
-
-Anche quando compaiono strumenti o terminologia sensibile, il contesto e didattico, di laboratorio o di analisi difensiva autorizzata.
+[Torna al portfolio](./README.md)
